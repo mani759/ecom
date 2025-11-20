@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My eCommerce Store - Products</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>My eCommerce Store</h1>
+            <div class="header-actions">
+                <a href="index.html" class="btn btn-secondary">Products</a>
+                <a href="admin.html" class="btn btn-secondary">Admin</a>
+                <a href="checkout.html" class="btn btn-primary cart-btn">
+                    Cart
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <h2 style="margin-bottom: 24px; font-size: 28px;">Our Products</h2>
+        <div class="product-grid" id="productList">
+            <p style="grid-column: 1/-1; text-align: center; padding: 32px;">Loading products...</p>
+        </div>
+    </main>
+
+    <!-- Firebase SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+    
+    <!-- Configuration (EMBEDDED) -->
+    <script>
+        // Firebase Configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyDlSGIwIyFfD-lxmW_JE8utZ-i6BnB9VUY",
+            authDomain: "website-ecom-4385c.firebaseapp.com",
+            databaseURL: "https://website-ecom-4385c-default-rtdb.firebaseio.com",
+            projectId: "website-ecom-4385c",
+            storageBucket: "website-ecom-4385c.firebasestorage.app",
+            messagingSenderId: "485352705756",
+            appId: "1:485352705756:web:7151d5320cb6810e55ee19",
+            measurementId: "G-V3RZ4KMLP4"
+        };
+
+        // Razorpay Configuration
+        const RAZORPAY_KEY = "rzp_test_YOUR_KEY_HERE";
+
+        // Initialize Firebase
+        firebase.initializeApp(firebaseConfig);
+        const db = firebase.database();
+    </script>
+    
+    <!-- Main Script -->
+    <script src="script.js"></script>
+    
+    <script>
+        // Load products on page load
+        loadProducts();
+        updateCartCount();
+    </script>
+</body>
+</html>

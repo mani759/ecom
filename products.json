@@ -1,0 +1,58 @@
+{
+  "products": {
+    "product1": {
+      "name": "Herbal Face Wash",
+      "description": "Gentle herbal face wash for all skin types. Natural ingredients that cleanse and refresh.",
+      "price": 299,
+      "offer": 249,
+      "stock": 50,
+      "image": "https://i.postimg.cc/rFNCG3Pw/download.jpg",
+      "category": "Beauty"
+    },
+    "product2": {
+      "name": "Wireless Earbuds",
+      "description": "Premium wireless earbuds with noise cancellation and 24-hour battery life.",
+      "price": 2999,
+      "offer": 1999,
+      "stock": 30,
+      "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400",
+      "category": "Electronics"
+    },
+    "product3": {
+      "name": "Cotton T-Shirt",
+      "description": "Comfortable 100% cotton t-shirt. Available in multiple colors and sizes.",
+      "price": 499,
+      "offer": 399,
+      "stock": 100,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
+      "category": "Clothing"
+    },
+    "product4": {
+      "name": "Smart Watch",
+      "description": "Fitness tracking smart watch with heart rate monitor and GPS.",
+      "price": 4999,
+      "offer": 3499,
+      "stock": 20,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400",
+      "category": "Electronics"
+    },
+    "product5": {
+      "name": "Yoga Mat",
+      "description": "Non-slip yoga mat with extra cushioning. Perfect for home workouts.",
+      "price": 799,
+      "offer": 599,
+      "stock": 45,
+      "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=400",
+      "category": "Fitness"
+    },
+    "product6": {
+      "name": "Backpack",
+      "description": "Durable waterproof backpack with laptop compartment. Ideal for travel.",
+      "price": 1299,
+      "offer": 999,
+      "stock": 35,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400",
+      "category": "Accessories"
+    }
+  }
+}
